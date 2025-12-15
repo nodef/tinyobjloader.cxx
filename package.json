@@ -1,0 +1,24 @@
+{
+  "name": "tinyobjloader.cxx",
+  "version": "1.2025.7",
+  "description": "Tiny but powerful single file wavefront obj loader; tinyobjloader (2012).",
+  "keywords": [
+    "c",
+    "library",
+    "obj",
+    "loader",
+    "wavefront",
+    "3d",
+    "model"
+  ],
+  "homepage": "https://github.com/nodef/tinyobjloader.cxx#readme",
+  "bugs": {
+    "url": "https://github.com/nodef/tinyobjloader.cxx/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodef/tinyobjloader.cxx.git"
+  },
+  "license": "MIT",
+  "main": "tinyobjloader.h"
+}
